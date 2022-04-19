@@ -1,0 +1,12 @@
+* [Speedrun Academy](https://beta.speedrunacademy.com/games/Celeste)
+* [Community Resources Page](https://docs.google.com/document/d/1BXmnx93pkX29jAVzE1CmVZpiJilAn9vOEgaYtwLyBs0/edit)
+* [Programmatic's New Any% Tutorial](https://www.youtube.com/playlist?list=PLhStVX8qWEnN9_RHk5N423BE5LHQFenss)
+* [Sub-30 Checkpoint Reference Sheet](https://docs.google.com/spreadsheets/d/1HsFtpz_wfA4yrMuZOMX-f69O6ZEZph8db1ReKX8SNIY/edit#gid=0)
+* [koralreef’s any% Cue Collection](https://github.com/koralreeef/anypercent-cuecollection)
+* [Ryan's (The0815Show) Community Gold Room Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTyA4tUOjqK40kh2fNVLBDOHh_A0bnWEr_cVxo3NC3_rGAZLO8y1ueGXKQFKYigs7yptvw7BdeKa5Rj/pubhtml#)
+* [Japanese Wiki](https://wikiwiki.jp/celeste/)
+* [Berry Camp Project](https://github.com/martin-sean/berry-camp)
+  * [Live site](https://www.berrycamp.com/)
+  * [Chapter tree JSON](https://github.com/martin-sean/berry-camp/blob/master/src/api/chapter-tree.json)
+* [Room Image Repository Download](https://drive.google.com/file/d/1J9weCamhMVhwnI93F5qHSU71EEjazkCs/view?usp=sharing)
+  * Format is chapter_sidenumber_checkpointnumber_roomnumber Eg, site_2_2_3 means site B, checkpoint 2, room 3
