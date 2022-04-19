@@ -1,5 +1,3 @@
-# Celeste Strats Hub
-
 ## Problem
 
 Although there are many resources for learning about Celeste speedrunning, each presents its own set of problems.
