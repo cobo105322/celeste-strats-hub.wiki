@@ -12,14 +12,14 @@ For those looking for reference material for a specific room or strat, if one of
 
 The goals of this project are:
 
-1. To create a repository of strats that:
+1. To create a [repository of strats](https://github.com/cobo105322/celeste-strats-hub/wiki/Strat-Repository-Details) that:
    1. Contains as many strats as possible for each room
    1. Covers as much detail as possible for each strat
    1. Have been verified by knowledgeable individuals
    1. Is easily searchable
    1. Contains metadata that allows it to be used in a variety of ways
    1. Can be exported and used by other projects
-1. To create a website that:
+1. To create a [website](https://github.com/cobo105322/celeste-strats-hub/wiki/Site-Design) that:
    1. Is a tutorial for users at a variety of skill levels and goal times
    1. Is a reference for users looking for information about any given room/strat
    1. Is easy and painless to use and navigate
