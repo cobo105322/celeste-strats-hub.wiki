@@ -7,5 +7,6 @@
 * [Japanese Wiki](https://wikiwiki.jp/celeste/) - has strats for every room in any%, recorded by nose_celeb (in Japaanese)
 * [Berry Camp Project](https://github.com/martin-sean/berry-camp) - similar project to this that stalled out
   * [Live site](https://www.berrycamp.com/) - just the pilot/structure demonstrating how it would work
-  * [Chapter tree JSON](https://github.com/martin-sean/berry-camp/blob/master/src/api/chapter-tree.json)
-* [Room Image Repository Download](https://drive.google.com/file/d/1J9weCamhMVhwnI93F5qHSU71EEjazkCs/view?usp=sharing) - format is chapter_sidenumber_checkpointnumber_roomnumber Eg, site_2_2_3 means site B, checkpoint 2, room 3
+  * [Project source code](https://github.com/wishcresp/berrycamp)
+  * [Project data](https://github.com/wishcresp/berrycamp-data)
+  * [Project images](https://github.com/wishcresp/berrycamp-images)
